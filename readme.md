@@ -2,10 +2,11 @@
 
 **PHP · Symfony · Laravel · Microservices · Python · React · Next.js**
 
-Self-taught programmer since 2008, with professional software development experience since 2017.
+Self-taught programmer since childhood, specializing in backend architecture, distributed systems, event-driven microservices, large-scale e-commerce platforms and complex 3rd-party API integrations.
+
 Specializing in backend architecture, distributed systems, event-driven microservices, large-scale e-commerce platforms, and complex third-party integrations.
 
-Currently working on personal projects in AI automation, multi-agent systems, digital twins, and modern C++.
+Currently working on personal projects in AI automation with multi-agent systems, digital twin simulator and C++.
 
 ---
 
