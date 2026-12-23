@@ -23,6 +23,16 @@ optimized indexing.
 
 **Stack:** PHP 8.3 · Laravel · MySQL · Redis · Laravel Horizon · Docker Compose
 
+**Query Performance - 1 Million Records**
+
+| Query strategy | Execution time |
+|---|---:|
+| JOIN / `whereHas` | 3,500+ ms |
+| Two-query / `whereIn` | **815 ms** |
+| Speedup | **≥ 4.3×** |
+
+
+
 #### 🏭 [Warehouse Digital Twin](https://github.com/ozankozan/digital-twin)
 
 A real-time 3D warehouse simulation featuring a deterministic C++20 simulation engine, Unix domain socket IPC, an asynchronous WebSocket gateway, and a React/Three.js operator panel.
